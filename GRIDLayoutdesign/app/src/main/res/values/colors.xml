@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Theme Colors -->
+    <color name="primary_purple">#4C3BCF</color>
+    <color name="primary_purple_dark">#3B2DB3</color>
+    <color name="background_light">#F4F5FB</color>
+    <color name="card_details_bg">#EBF0FA</color>
+
+    <!-- Grid Item Button Colors -->
+    <color name="card_profile">#1E88E5</color>
+    <color name="card_courses">#43A047</color>
+    <color name="card_attendance">#FB8C00</color>
+    <color name="card_assignments">#8E24AA</color>
+    <color name="card_results">#00ACC1</color>
+    <color name="card_contact">#EC407A</color>
+
+    <!-- Text Colors -->
+    <color name="text_dark">#1F2937</color>
+    <color name="text_secondary">#4B5563</color>
+    <color name="attendance_green">#2E7D32</color>
+</resources>

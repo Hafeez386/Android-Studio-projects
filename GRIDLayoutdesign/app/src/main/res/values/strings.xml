@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GRID Layout design</string>
+    <string name="title_student_dashboard">Student Dashboard</string>
+    <string name="title_student_profile">Student Profile</string>
+    <string name="title_courses">Courses</string>
+    <string name="title_attendance">Attendance</string>
+    <string name="title_assignments">Assignments</string>
+    <string name="title_results">Results</string>
+    <string name="title_contact_us">Contact Us</string>
+    <string name="btn_back">←  Back</string>
+
+    <!-- Student Profile strings -->
+    <string name="profile_name">Name       :  Hafeez</string>
+    <string name="profile_roll_no">Roll No    :  F23608049</string>
+    <string name="profile_department">Department :  Computer Science</string>
+    <string name="profile_university">University :  NUTECH</string>
+
+    <!-- Courses strings -->
+    <string name="course_1">• Software Engineering</string>
+    <string name="course_2">• Database Systems</string>
+    <string name="course_3">• Mobile Application Development</string>
+    <string name="course_4">• Artificial Intelligence</string>
+
+    <!-- Attendance strings -->
+    <string name="attendance_label">Your Attendance\nis:</string>
+    <string name="attendance_value">95%</string>
+
+    <!-- Assignments strings -->
+    <string name="assignment_1">• Mobile App Dev - Lab Assignment 3 (Completed)</string>
+    <string name="assignment_2">• Database Systems - Quiz 2 (Submitted)</string>
+    <string name="assignment_3">• Software Engineering - SRS Report (Due)</string>
+
+    <!-- Results strings -->
+    <string name="results_gpa_label">Current CGPA:</string>
+    <string name="results_gpa_value">3.85 / 4.00</string>
+    <string name="results_semester">Semester: Fall 2024 (Semester 6)</string>
+
+    <!-- Contact Us strings -->
+    <string name="contact_email">Email   :  hafeez@nutech.edu.pk</string>
+    <string name="contact_phone">Phone  :  +92 51 1234567</string>
+    <string name="contact_dept">Office :  Department of CS, NUTECH</string>
+</resources>

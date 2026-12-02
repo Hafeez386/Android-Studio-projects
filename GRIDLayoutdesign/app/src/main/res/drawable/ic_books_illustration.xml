@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+  <!-- Blue book top -->
+  <path
+      android:fillColor="#1E88E5"
+      android:pathData="M20,20 L70,20 C75,20 78,23 78,27 C78,31 75,34 70,34 L20,34 Z" />
+  <path
+      android:fillColor="#1565C0"
+      android:pathData="M20,20 L25,20 L25,34 L20,34 Z" />
+  <path
+      android:fillColor="#E0E0E0"
+      android:pathData="M70,22 L75,22 C77,22 78,23 78,27 C78,31 77,32 75,32 L70,32 Z" />
+
+  <!-- Green book middle -->
+  <path
+      android:fillColor="#43A047"
+      android:pathData="M15,38 L75,38 C80,38 83,41 83,45 C83,49 80,52 75,52 L15,52 Z" />
+  <path
+      android:fillColor="#2E7D32"
+      android:pathData="M15,38 L20,38 L20,52 L15,52 Z" />
+  <path
+      android:fillColor="#E0E0E0"
+      android:pathData="M75,40 L80,40 C82,40 83,41 83,45 C83,49 82,50 80,50 L75,50 Z" />
+
+  <!-- Red book bottom -->
+  <path
+      android:fillColor="#E53935"
+      android:pathData="M25,56 L85,56 C90,56 93,59 93,63 C93,67 90,70 85,70 L25,70 Z" />
+  <path
+      android:fillColor="#C62828"
+      android:pathData="M25,56 L30,56 L30,70 L25,70 Z" />
+  <path
+      android:fillColor="#E0E0E0"
+      android:pathData="M85,58 L90,58 C92,58 93,59 93,63 C93,67 92,68 90,68 L85,68 Z" />
+</vector>
